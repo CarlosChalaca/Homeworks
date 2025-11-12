@@ -1,0 +1,12 @@
+@mixin soft-shadow($blur: 10px, $color: rgba(0, 0, 0, 0.08)) {
+    box-shadow: 0 2px $blur $color;
+  }
+  
+  @mixin rounded($radius: 8px) {
+    border-radius: $radius;
+  }
+  
+  @mixin transition($time: 0.25s) {
+    transition: all $time ease-in-out;
+  }
+  

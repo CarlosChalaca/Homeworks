@@ -1,0 +1,8 @@
+@use "sass:color"; 
+$primary-color: #4a90e2;
+$secondary-color: #eef5ff;
+$accent-color: #2a75bb;
+$hover-color: color.adjust($primary-color, $lightness: 15%);
+$border-color: color.adjust($primary-color, $lightness: 30%);
+$text-color: #1e1e1e;
+$font-stack: "Segoe UI", "Poppins", sans-serif;

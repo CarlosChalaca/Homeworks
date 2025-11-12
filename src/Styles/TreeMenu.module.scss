@@ -1,0 +1,40 @@
+@use "sass:color";
+@use "./variables" as *;
+@use "./mixins" as *;
+
+.node {
+  margin-left: 6px;
+}
+
+.item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  color: $text-color;
+  text-decoration: none;
+  @include transition(0.25s);
+
+  &:hover {
+    background-color: $hover-color;
+    color: white;
+    @include soft-shadow(8px, rgba(0, 0, 0, 0.1));
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+  }
+}
+
+.children {
+  margin-left: 14px;
+  border-left: 2px solid $border-color;
+  padding-left: 10px;
+  margin-top: 5px;
+  @include transition(0.3s);
+}

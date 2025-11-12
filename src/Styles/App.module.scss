@@ -1,0 +1,43 @@
+@use "sass:color";
+@use "./variables" as *;
+@use "./mixins" as *;
+
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: $font-stack;
+  color: $text-color;
+  background: linear-gradient(to bottom right, #ffffff, #f6f8ff);
+}
+
+.sidebar {
+  width: 260px;
+  background: linear-gradient(to bottom, $secondary-color, color.adjust($secondary-color, $lightness: -5%));
+  padding: 1.5rem;
+  border-right: 1px solid $border-color;
+  @include soft-shadow(15px);
+  @include transition(0.3s);
+}
+
+.sidebar h2 {
+  font-weight: 600;
+  color: $primary-color;
+  margin-bottom: 1rem;
+}
+
+.main {
+  flex: 1;
+  padding: 3rem;
+  @include transition(0.3s);
+
+  h1 {
+    color: $accent-color;
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+  }
+}
+
